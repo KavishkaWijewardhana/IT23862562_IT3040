@@ -1,0 +1,12 @@
+node_modules/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+test-results.json
+*.log
+.DS_Store
+
+# Temporary inspection scripts
+inspect-page.js
+find-output.js
+auth.json

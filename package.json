@@ -1,0 +1,22 @@
+{
+  "name": "singlish-sinhala-converter-tests",
+  "version": "1.0.0",
+  "description": "Playwright test automation for Singlish to Sinhala converter",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:positive": "playwright test tests/positive-functional.spec.ts",
+    "test:negative": "playwright test tests/negative-functional.spec.ts",
+    "test:ui-tests": "playwright test tests/ui-tests.spec.ts",
+    "test:report": "playwright show-report",
+    "test:debug": "playwright test --debug"
+  },
+  "keywords": ["playwright", "testing", "sinhala", "singlish"],
+  "author": "IT23551466",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.41.0",
+    "@types/node": "^20.10.0"
+  }
+}
